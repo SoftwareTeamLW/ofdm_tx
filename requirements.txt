@@ -1,0 +1,9 @@
+# Transmit-only (tx profile)
+numpy>=1.20,<3
+scipy>=1.8
+PyQt5>=5.15
+pyqtgraph>=0.12
+
+# System-provided, not pip-installable on JetPack: uhd (UHD Python
+# bindings).  Install them from the system package, e.g.
+#   sudo apt install python3-uhd
